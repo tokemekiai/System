@@ -1,4 +1,4 @@
-# Phone Info — OSINT & Lookup CLI Suite
+# kali linux system fix 
 
 **Author:** Elijah Atienza (CEO of TokemekiAi)  
 **Group:** The Shadow Group  
@@ -7,27 +7,33 @@
 
 ---
 
-## About Phone Info
-
-**Phone Info** is an animated terminal-based OSINT and lookup suite featuring a centered yellow ASCII dragon emblem, side-by-side tool panels, loading and policy animations, single-account storage at `/root/accounts/phoneuser.data` (with a 2-hour live lock after 10 failed login attempts and owner verification via `ElijahAtienza`), and **100 categorized tools (10 categories × 10 tools each)**. All tools are packaged inside the repository's `.zip` archive.
+Who this is for
+New Kali users who hit errors right after installing
+Anyone with broken packages, update failures, or tools that stopped working
+People running Kali on a VM, WSL, a live USB, or bare metal
 
 ---
 
 ## Installation & Setup (Download Tools-installer First)
 
-> **Required First Step:** Download and set up **`Tools-installer`** first before extracting or running the tools inside the `.zip` archive.
+> **Required First Step:** Download and set up **`Tools-installer`** first before using it install the github https://github.com/tokemekiai/Github_repo_tools.
 
 ```bash
 # 1. Download and run Tools-installer first
-cd Tools-installer
+cd Github_repo_tools
 ls -la
 # Run the installer script inside Tools-installer according to its instructions
 
-# 2. Extract the tools ZIP archive
-cd ..
-unzip <YOUR_TOOLS_ARCHIVE>.zip -d ./tools
-cd ./tools
+# 2. Open the folder as root
+for bash -
+cd /home/userbane/Github_repo_tools/SystemFix_bash
+bash Tools-Installer.sh
 
-# 3. Install required Python packages and launch Phone Info
-pip install requests phonenumbers
-sudo python3 phone_info.py
+For Python -
+cd /home/usernmae/Github_repo_tools/SystemFix_python
+python3 Tools-Installer.py
+
+
+# 3. Picking
+Pick one of the tools you wanna install in the system
+And can also build the repo about it and can reboot as well 
