@@ -1,5 +1,9 @@
 # kali linux system fix 
-
+<p align="center">
+  <img src="assets/github_banner.png"
+       alt="The Shadow Installer - Kali Linux System Repair"
+       width="100%">
+</p>
 **Author:** Elijah Atienza (CEO of TokemekiAi)  
 **Group:** The Shadow Group  
 **Version:** 2.1.0  
